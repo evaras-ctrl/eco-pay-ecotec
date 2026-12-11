@@ -1,0 +1,30 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Configuracion de herramientas
+.pytest_cache/
+.coverage
+htmlcov/
+.bandit
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Archivos de Google Colab
+.ipynb_checkpoints/
